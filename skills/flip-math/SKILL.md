@@ -1,6 +1,6 @@
 ---
 name: flip-math
-description: Work out whether a Marketplace flip is worth it: buying purpose (personal use vs resale vs repair vs gift), realistic resale clearing price, jackpot anchor, sweet spot, hard ceiling, travel and holding costs. Use when the user asks what to offer, whether a deal has margin, or what ceiling to set for resale.
+description: "Work out whether a Marketplace flip is worth it: buying purpose (personal use vs resale vs repair vs gift), realistic resale clearing price, jackpot anchor, sweet spot, hard ceiling, travel and holding costs. Use when the user asks what to offer, whether a deal has margin, or what ceiling to set for resale."
 license: MIT
 ---
 

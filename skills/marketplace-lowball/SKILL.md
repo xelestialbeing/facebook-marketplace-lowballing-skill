@@ -1,6 +1,6 @@
 ---
 name: marketplace-lowball
-description: Negotiate Facebook Marketplace sellers down to buy cheap for resale: leverage framing, psychological tactics, tiny concessions, silence, walk-away discipline, and exact-text approval before anything sends. Use when the user wants a lowball offer drafted or a seller chat negotiated down.
+description: "Negotiate Facebook Marketplace sellers down to buy cheap for resale: leverage framing, psychological tactics, tiny concessions, silence, walk-away discipline, and exact-text approval before anything sends. Use when the user wants a lowball offer drafted or a seller chat negotiated down."
 license: MIT
 ---
 

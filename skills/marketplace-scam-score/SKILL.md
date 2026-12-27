@@ -1,6 +1,6 @@
 ---
 name: marketplace-scam-score
-description: Score any Facebook Marketplace, OLX, Craigslist, OfferUp or Gumtree seller 0-100 for scam risk before paying: account age, stock photos, location mismatch, advance demands, pressure tactics, hard-fail overrides, and proof to demand. Use when the user asks if a seller or listing is a scam, safe, or legit.
+description: "Score any Facebook Marketplace, OLX, Craigslist, OfferUp or Gumtree seller 0-100 for scam risk before paying: account age, stock photos, location mismatch, advance demands, pressure tactics, hard-fail overrides, and proof to demand. Use when the user asks if a seller or listing is a scam, safe, or legit."
 license: MIT
 ---
 
