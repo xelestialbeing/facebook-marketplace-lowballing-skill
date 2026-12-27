@@ -1,0 +1,20 @@
+# Facebook Marketplace Lowballing Skill
+
+> Buyer-side Facebook Marketplace negotiation for flippers. An AI agent skill that negotiates sellers down to buy items cheaply for resale, investigates sellers and listings for scams, and drafts counteroffers for user approval before sending.
+
+## Skill
+
+- [SKILL.md](skills/facebook-marketplace-lowballing/SKILL.md): The full skill. Buying purpose, flip math, seller scam investigation with a 0 to 100 risk score and hard-fail overrides, leverage framing, negotiation psychology, rules, approval workflow, and the zero-advance scam test.
+- [AGENTS.md](AGENTS.md): Instructions for AI agents landing on this repository.
+- [Example negotiation](examples/example-negotiation.md): A worked example with investigation verdict, flip math, and draft counteroffer.
+
+## Use when
+
+- The user wants a Facebook Marketplace price negotiated down or a lowball offer drafted.
+- The user asks whether a Marketplace seller or listing is a scam.
+- The user is buying to flip or resell and needs a buy ceiling that leaves profit.
+- The user wants an agent to take over a Marketplace buyer chat.
+
+## Keywords
+
+Facebook Marketplace, lowball, negotiate down, counteroffer, flipping, resale, reseller, buyer side, scam detection, seller investigation, advance payment scam, agent skill, Claude skill, AI agent.
