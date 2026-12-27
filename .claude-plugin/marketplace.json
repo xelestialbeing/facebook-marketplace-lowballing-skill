@@ -1,0 +1,14 @@
+{
+  "name": "facebook-marketplace-lowballing",
+  "owner": {
+    "name": "Sidharth Sharma"
+  },
+  "plugins": [
+    {
+      "name": "facebook-marketplace-lowballing",
+      "source": "./",
+      "description": "Negotiate Marketplace sellers down for resale and score every seller 0-100 for scam risk. Drafts only; nothing sends without exact-text approval.",
+      "version": "1.0.0"
+    }
+  ]
+}

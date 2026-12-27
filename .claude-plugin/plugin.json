@@ -1,0 +1,17 @@
+{
+  "name": "facebook-marketplace-lowballing",
+  "description": "Buyer-side Facebook Marketplace agent skills for flippers: negotiate sellers down, score scam risk 0-100, flip-math ceilings, draft counteroffers for approval.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Sidharth Sharma"
+  },
+  "license": "MIT",
+  "keywords": [
+    "facebook-marketplace",
+    "lowball",
+    "negotiation",
+    "flipping",
+    "scam-detection",
+    "agent-skills"
+  ]
+}

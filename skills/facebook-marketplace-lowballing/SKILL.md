@@ -144,3 +144,7 @@ metadata:
 - Meet in a busy public place in daylight for pickup, and bring the exact agreed amount only after the price is settled in chat.
 
 - Drop and report a seller who refuses real photos, refuses in person pickup, demands an advance, or changes the location or price at the last moment.
+
+## Disclaimer
+
+This skill drafts and advises. It does not scrape Marketplace, bulk-message sellers, or evade platform limits. The user reviews and approves every message, and is responsible for following Marketplace's rules on their own account. Only claim costs that are real: do not volunteer easy logistics, and never fabricate them. Not affiliated with Meta or Facebook.

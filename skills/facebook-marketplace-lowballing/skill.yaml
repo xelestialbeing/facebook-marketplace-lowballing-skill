@@ -1,5 +1,4 @@
-name: "facebook_marketplace_lowballing"
+name: "facebook-marketplace-lowballing"
 title: "Facebook Marketplace Lowballing"
-description: "Aggressively negotiate Facebook Marketplace sellers down to buy items cheaply for resale, with seller scam investigation before any commitment. Use in the Facebook low balling workspace and whenever the user wants a Marketplace price pushed down."
+description: "Negotiate Facebook Marketplace sellers down to buy items cheaply for resale, with seller scam investigation and a 0-100 scam risk score before any commitment. Use whenever the user wants a Marketplace price pushed down, a lowball offer drafted, or a seller checked."
 category: "Shopping"
-include_in_prompt: true
