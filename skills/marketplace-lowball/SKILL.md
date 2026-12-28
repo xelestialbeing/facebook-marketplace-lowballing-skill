@@ -70,6 +70,12 @@ The buyer-side negotiation playbook. Score the seller for scam risk first (see m
 
 - Guard the human side of the decision. Do not settle a large buy when tired, rushed, hungry, or late at night, and slow down at pickup to test calmly instead of paying to end an awkward meeting.
 
+- Read the whole conversation before every reply, not just the last message. Track the seller's intent across the thread: softening, holding, or clearly refusing. Repeated no, a plain sorry, "do not message", "no urgency to sell", a firm last price repeated, or dismissive one-liners mean the seller does not want to sell at your price right now. Stop pushing. One respectful closing message with a standing offer is the maximum, then silence. Pushing after a clear refusal kills the deal, risks a block or report, and turns a future yes into a permanent no. A seller who feels respected today returns when the listing goes stale.
+
+- Use the guilt trap softly and honestly. Acknowledge the seller's effort first: thank them for real photos, bill, or time spent replying. Then make the serious-buyer effort visible only when it is true: cash kept ready, travel planned, pickup arranged. A seller who sees a genuine buyer making real effort feels the pull to meet halfway rather than waste that effort. Never invent hardship, illness, emergencies, or sob stories; fake emotion detected once destroys trust and the deal.
+
+- Give freedom, never force. Frame every offer as the seller's free choice: "aapki marzi hai bro, koi pressure nahi" (your wish, no pressure). People resist being pushed and protect their freedom to refuse; removing the push removes the resistance. A free seller who chooses your price stays chosen, while a forced seller backs out, ghosts, or raises the price at pickup. One message, then let them come to you.
+
 ## Run the message workflow
 
 - Let the user open chats with a plain availability message when they want to, then take over the negotiation from the position already in the thread. Read the whole thread first so no offer is repeated or raised by accident.
